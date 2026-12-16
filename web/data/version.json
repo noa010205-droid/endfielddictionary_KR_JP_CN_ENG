@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.10.22",
+  "version": "2026.12.16.23",
   "gameVersion": "1.7",
-  "updated": "2026-12-10",
-  "count": 2029,
+  "updated": "2026-12-16",
+  "count": 2033,
   "sourceRows": 146,
   "clientExport": "2026-06-22",
   "clientItemIds": 2348,
@@ -10,8 +10,8 @@
   "thumbnailCandidates": 1843,
   "pronunciationMode": "preview",
   "pronunciationCoverage": {
-    "ko": 2024,
-    "ja": 1102,
-    "zh": 2025
+    "ko": 2028,
+    "ja": 1106,
+    "zh": 2029
   }
 }

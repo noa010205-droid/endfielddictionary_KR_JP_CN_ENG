@@ -122711,5 +122711,177 @@
     "gameVersion": "1.7",
     "updated": "2026-12-10",
     "reviewStatus": "official-announcement"
+  },
+  {
+    "id": "official-item-carrot-payper",
+    "category": "item",
+    "subcategory": "이벤트 교환 재화",
+    "names": {
+      "ko": "당근 돈다발",
+      "ja": "キャロット幣",
+      "zh": "萝卜大钞",
+      "en": "Carrot Payper"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "official-world-of-shrooms-ko",
+      "official-world-of-shrooms-ja",
+      "official-world-of-shrooms-zh",
+      "official-world-of-shrooms-en"
+    ],
+    "official": true,
+    "verified": {
+      "ko": "official",
+      "ja": "official",
+      "zh": "official",
+      "en": "official"
+    },
+    "glossary": true,
+    "notes": "행운의 당근 이벤트 도전 보상 및 기념품 교환소 재화.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-16",
+    "reviewStatus": "official-announcement",
+    "pronunciations": {
+      "ko": "danggeun dondabal",
+      "ja": "kyarotto hei",
+      "zh": "luó bo dà chāo"
+    },
+    "pronunciationMode": "automatic"
+  },
+  {
+    "id": "official-item-crown-snatcher-bright-star-frame",
+    "category": "item",
+    "subcategory": "프로필 프레임",
+    "names": {
+      "ko": "왕관을 빼앗은 자의 샛별",
+      "ja": "栄冠の星",
+      "zh": "摘冠者的耀星",
+      "en": "Crown-Snatcher's Bright Star"
+    },
+    "aliases": {
+      "ko": [
+        "프로필 프레임 · 왕관을 빼앗은 자의 샛별"
+      ],
+      "ja": [
+        "フレーム・栄冠の星"
+      ],
+      "zh": [
+        "头像框·摘冠者的耀星"
+      ],
+      "en": [
+        "Portrait Frame: Crown-Snatcher's Bright Star"
+      ]
+    },
+    "sources": [
+      "official-world-of-shrooms-ko",
+      "official-world-of-shrooms-ja",
+      "official-world-of-shrooms-zh",
+      "official-world-of-shrooms-en"
+    ],
+    "official": true,
+    "verified": {
+      "ko": "official",
+      "ja": "official",
+      "zh": "official",
+      "en": "official"
+    },
+    "glossary": true,
+    "notes": "방흥! 경기 대회! 도전 이벤트 보상 프로필 프레임.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-16",
+    "reviewStatus": "official-announcement",
+    "pronunciations": {
+      "ko": "wanggwaneul ppaeaseun jaui saetbyeol",
+      "ja": "eikan no hoshi",
+      "zh": "zhāi guān zhě de yào xīng"
+    },
+    "pronunciationMode": "automatic"
+  },
+  {
+    "id": "official-item-advanced-progression-selection-crate-2",
+    "category": "item",
+    "subcategory": "보상 및 선택 상자",
+    "names": {
+      "ko": "고급 육성 선택 상자 II",
+      "ja": "上級育成強化ボックスⅡ",
+      "zh": "高阶培养自选箱Ⅱ",
+      "en": "Advanced Progression Selection Crate Ⅱ"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "official-world-of-shrooms-ko",
+      "official-world-of-shrooms-ja",
+      "official-world-of-shrooms-zh",
+      "official-world-of-shrooms-en"
+    ],
+    "official": true,
+    "verified": {
+      "ko": "official",
+      "ja": "official",
+      "zh": "official",
+      "en": "official"
+    },
+    "glossary": true,
+    "notes": "이벤트 보상용 II형 상자. 기존 I형 상자와 별개의 항목.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-16",
+    "reviewStatus": "official-announcement",
+    "pronunciations": {
+      "ko": "gogeup yukseong seontaek sangja II",
+      "ja": "joukyuu ikusei kyouka bokkusu II",
+      "zh": "gāo jiē péi yǎng zì xuǎn xiāng II"
+    },
+    "pronunciationMode": "automatic"
+  },
+  {
+    "id": "official-content-season-of-wariness",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "경계의 회상",
+      "ja": "警戒シーズン",
+      "zh": "警觉赛季",
+      "en": "Season of Wariness"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "official-world-of-shrooms-ko",
+      "official-world-of-shrooms-ja",
+      "official-world-of-shrooms-zh",
+      "official-world-of-shrooms-en"
+    ],
+    "official": true,
+    "verified": {
+      "ko": "official",
+      "ja": "official",
+      "zh": "official",
+      "en": "official"
+    },
+    "glossary": true,
+    "notes": "전쟁의 메아리 2026년 12월 16일 개방 시즌. 개별 스테이지 명칭은 이 공지에서 확인되지 않음.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-16",
+    "reviewStatus": "official-announcement",
+    "pronunciations": {
+      "ko": "gyeonggyeui hoesang",
+      "ja": "keikai shiizun",
+      "zh": "jǐng jué sài jì"
+    },
+    "pronunciationMode": "automatic"
   }
 ]

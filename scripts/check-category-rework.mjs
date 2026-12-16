@@ -36,3 +36,20 @@ for (const [id, group, names] of [
 run("mainCategory='other'");el.query.value='Rising Star of Tomorrow';elCategory.value='all';
 assert(run('matching()').some(row=>row.id==='client-item-item_pic_5_chr_0019_karin'&&row.category==='item'));
 console.log('PASS: official operator and weapon names in four languages, distinct character picture');
+
+for (const [id, category, names] of [
+  ['official-item-carrot-payper','item',['당근 돈다발','キャロット幣','萝卜大钞','Carrot Payper']],
+  ['official-item-crown-snatcher-bright-star-frame','item',['왕관을 빼앗은 자의 샛별','栄冠の星','摘冠者的耀星',"Crown-Snatcher's Bright Star"]],
+  ['official-item-advanced-progression-selection-crate-2','item',['고급 육성 선택 상자 II','上級育成強化ボックスⅡ','高阶培养自选箱Ⅱ','Advanced Progression Selection Crate Ⅱ']],
+  ['official-content-season-of-wariness','content',['경계의 회상','警戒シーズン','警觉赛季','Season of Wariness']]
+]) {
+  run("mainCategory='other'"); elCategory.value='all';
+  for (const query of names) {
+    el.query.value=query;
+    const hits=run('matching()');
+    assert(hits.some(row=>row.id===id && row.category===category && row.official &&
+      Object.values(row.verified).every(v=>v==='official')), query);
+  }
+}
+assert(run('state.rows').some(row=>row.id==='client-item-item_case_bp_selfselect_skillsp_1'));
+console.log('PASS: four Dec. 16 entries searchable in all locales; Tier I retained');

@@ -47,13 +47,45 @@ verify(mimino, {ko:'미미노', ja:'ミミノ', zh:'米米诺', en:'Mimino'}, '5
 weapon.subcategory = '권총';
 verify(weapon, weaponNames, '5성 권총. 공식 버전 공지의 한국어·일본어·중국어 간체·영어 표기를 확인했습니다.');
 
+const additions = [
+  ['official-item-carrot-payper', 'item', '이벤트 교환 재화',
+    {ko:'당근 돈다발', ja:'キャロット幣', zh:'萝卜大钞', en:'Carrot Payper'},
+    '행운의 당근 이벤트 도전 보상 및 기념품 교환소 재화.'],
+  ['official-item-crown-snatcher-bright-star-frame', 'item', '프로필 프레임',
+    {ko:'왕관을 빼앗은 자의 샛별', ja:'栄冠の星', zh:'摘冠者的耀星', en:"Crown-Snatcher's Bright Star"},
+    '방흥! 경기 대회! 도전 이벤트 보상 프로필 프레임.',
+    {ko:['프로필 프레임 · 왕관을 빼앗은 자의 샛별'], ja:['フレーム・栄冠の星'], zh:['头像框·摘冠者的耀星'], en:["Portrait Frame: Crown-Snatcher's Bright Star"]}],
+  ['official-item-advanced-progression-selection-crate-2', 'item', '보상 및 선택 상자',
+    {ko:'고급 육성 선택 상자 II', ja:'上級育成強化ボックスⅡ', zh:'高阶培养自选箱Ⅱ', en:'Advanced Progression Selection Crate Ⅱ'},
+    '이벤트 보상용 II형 상자. 기존 I형 상자와 별개의 항목.'],
+  ['official-content-season-of-wariness', 'content', null,
+    {ko:'경계의 회상', ja:'警戒シーズン', zh:'警觉赛季', en:'Season of Wariness'},
+    '전쟁의 메아리 2026년 12월 16일 개방 시즌. 개별 스테이지 명칭은 이 공지에서 확인되지 않음.']
+];
+const nameKey = value => String(value ?? '').normalize('NFKC').toLowerCase().replace(/[\p{P}\s]/gu, '');
+for (const [id, category, subcategory, names, notes, aliases = {}] of additions) {
+  const existing = rows.find(row => row.id === id);
+  const collision = rows.find(row => row.id !== id &&
+    langs.some(lang => [row.names[lang], ...(row.aliases?.[lang] ?? [])]
+      .some(value => nameKey(value) === nameKey(names[lang]))));
+  if (collision) throw new Error(`Official term would duplicate existing ID ${collision.id}: ${id}`);
+  if (!existing) rows.push({
+    id, category, subcategory, names,
+    aliases: Object.fromEntries(langs.map(lang => [lang, aliases[lang] ?? []])),
+    sources: sourceIds, official: true,
+    verified: Object.fromEntries(langs.map(lang => [lang, 'official'])),
+    glossary: true, notes, gameVersion: '1.7', updated: '2026-12-16',
+    reviewStatus: 'official-announcement'
+  });
+}
+
 const counts = new Map();
 for (const row of rows) counts.set(row.category, (counts.get(row.category) || 0) + 1);
 const missingImages = rows.filter(row => !row.thumbnail?.urls?.length);
 write(paths.rows, rows);
 write(paths.sources, sources);
 write(paths.categories, [...counts.keys()].sort().map(id => ({id, count: counts.get(id)})));
-write(paths.version, {...version, version: '2026.12.10.22', updated: '2026-12-10', count: rows.length, thumbnailCandidates: rows.length - missingImages.length});
+write(paths.version, {...version, version: '2026.12.16.23', updated: '2026-12-16', count: rows.length, thumbnailCandidates: rows.length - missingImages.length});
 const imageReport = new URL('./unresolved-images.tsv', import.meta.url);
 fs.writeFileSync(imageReport, 'id\tcategory\tko\ten\n' + missingImages.map(row => [row.id,row.category,row.names.ko,row.names.en].join('\t')).join('\n') + '\n');
 const unverified = new URL('./latest-review-unverified.tsv', import.meta.url);

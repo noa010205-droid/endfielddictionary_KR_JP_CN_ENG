@@ -1,5 +1,11 @@
 # Endfield Dictionary — 진행 기록
 
+## Build 23 (2026-12-16)
+
+- 추가 (한·일·중 간체·영): 당근 돈다발(이벤트 교환 재화), 왕관을 빼앗은 자의 샛별(프로필 프레임), 고급 육성 선택 상자 II(기존 I형과 별개), 경계의 회상(전쟁의 메아리 시즌).
+- 검증: 미미노·떠오르는 별과 복각 대상인 로시·늑대의 혈흔은 이미 등록되어 있어 기존 항목을 유지했습니다. 신규 항목의 게임 내부 ID나 이미지, 시즌 스테이지 이름은 추정하지 않았습니다.
+- 공식 버전 안내: [한국어](https://endfield.gryphline.com/ko-kr/news/0740) · [일본어](https://endfield.gryphline.com/ja-jp/news/0740) · [중국어 간체](https://endfield.hypergryph.com/news/5979) · [영어](https://endfield.gryphline.com/en-us/news/0740).
+
 ## Build 22 (2026-12-10)
 
 - 미미노의 기존 ID를 유지하고 한·일·중(간체)·영 표기를 공식 버전 공지로 검증했습니다.
