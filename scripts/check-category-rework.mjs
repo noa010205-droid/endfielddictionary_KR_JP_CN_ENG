@@ -53,3 +53,12 @@ for (const [id, category, names] of [
 }
 assert(run('state.rows').some(row=>row.id==='client-item-item_case_bp_selfselect_skillsp_1'));
 console.log('PASS: four Dec. 16 entries searchable in all locales; Tier I retained');
+
+run("mainCategory='other'"); elCategory.value='group:world';
+for (const query of ['방흥! 경기 대회!','方興！アリーナ！','方兴！竞技大会！','RISE! MEGA ARENA!']) {
+  el.query.value=query;
+  const hits=run('matching()');
+  assert.equal(hits.filter(r=>r.id==='official-content-rise-mega-arena' && r.category==='content' &&
+    r.official && Object.values(r.verified).every(v=>v==='official')).length,1,query);
+}
+console.log('PASS: RISE! MEGA ARENA! in all four locales under content');

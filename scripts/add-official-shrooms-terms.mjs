@@ -60,7 +60,10 @@ const additions = [
     '이벤트 보상용 II형 상자. 기존 I형 상자와 별개의 항목.'],
   ['official-content-season-of-wariness', 'content', null,
     {ko:'경계의 회상', ja:'警戒シーズン', zh:'警觉赛季', en:'Season of Wariness'},
-    '전쟁의 메아리 2026년 12월 16일 개방 시즌. 개별 스테이지 명칭은 이 공지에서 확인되지 않음.']
+    '전쟁의 메아리 2026년 12월 16일 개방 시즌. 개별 스테이지 명칭은 이 공지에서 확인되지 않음.'],
+  ['official-content-rise-mega-arena', 'content', null,
+    {ko:'방흥! 경기 대회!', ja:'方興！アリーナ！', zh:'方兴！竞技大会！', en:'RISE! MEGA ARENA!'},
+    '한정 도전 이벤트. 2026년 12월 16일 개방, 12월 18일 도전 콘텐츠 갱신. 개별 스테이지 명칭은 이 공지에서 확인되지 않음.']
 ];
 const nameKey = value => String(value ?? '').normalize('NFKC').toLowerCase().replace(/[\p{P}\s]/gu, '');
 for (const [id, category, subcategory, names, notes, aliases = {}] of additions) {
@@ -74,7 +77,7 @@ for (const [id, category, subcategory, names, notes, aliases = {}] of additions)
     aliases: Object.fromEntries(langs.map(lang => [lang, aliases[lang] ?? []])),
     sources: sourceIds, official: true,
     verified: Object.fromEntries(langs.map(lang => [lang, 'official'])),
-    glossary: true, notes, gameVersion: '1.7', updated: '2026-12-16',
+    glossary: true, notes, gameVersion: '1.7', updated: id === 'official-content-rise-mega-arena' ? '2026-12-19' : '2026-12-16',
     reviewStatus: 'official-announcement'
   });
 }
@@ -85,7 +88,7 @@ const missingImages = rows.filter(row => !row.thumbnail?.urls?.length);
 write(paths.rows, rows);
 write(paths.sources, sources);
 write(paths.categories, [...counts.keys()].sort().map(id => ({id, count: counts.get(id)})));
-write(paths.version, {...version, version: '2026.12.16.23', updated: '2026-12-16', count: rows.length, thumbnailCandidates: rows.length - missingImages.length});
+write(paths.version, {...version, version: '2026.12.19.24', updated: '2026-12-19', count: rows.length, thumbnailCandidates: rows.length - missingImages.length});
 const imageReport = new URL('./unresolved-images.tsv', import.meta.url);
 fs.writeFileSync(imageReport, 'id\tcategory\tko\ten\n' + missingImages.map(row => [row.id,row.category,row.names.ko,row.names.en].join('\t')).join('\n') + '\n');
 const unverified = new URL('./latest-review-unverified.tsv', import.meta.url);
