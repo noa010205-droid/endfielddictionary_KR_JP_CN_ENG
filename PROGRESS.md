@@ -1,5 +1,12 @@
 # Endfield Dictionary — 진행 기록
 
+## Build 25 (2026-12-22)
+
+- 추가 (한·일·중 간체·영): **정리자! 선물을 관리할 시간이야!** / **仕分けの達人** / **分拣吧！管礼员** / **Endmin! Let's Sort the Prezzies!** (12월 23일 개방 예정).
+- 추가 (한·일·중 간체·영): **'행운의 당근'의 별난 놀이** / **『ラッキーキャロット』のわくわくゲーム** / **“幸运萝卜”的妙趣游乐** / **Lucky Carrot's Games of Wonder** (12월 23일 콘텐츠 갱신 예정).
+- 기존 2,034개 항목 유지, 총 2,036개. 공식 명칭만 추가하며 미확인 이미지·스테이지 ID는 추정하지 않았습니다.
+- 공식 버전 안내: [한국어](https://endfield.gryphline.com/ko-kr/news/0740) · [일본어](https://endfield.gryphline.com/ja-jp/news/0740) · [중국어 간체](https://endfield.hypergryph.com/news/5979) · [영어](https://endfield.gryphline.com/en-us/news/0740).
+
 ## Build 24 (2026-12-19)
 
 - 추가 (한·일·중 간체·영): 도전 이벤트 **방흥! 경기 대회!** / **方興！アリーナ！** / **方兴！竞技大会！** / **RISE! MEGA ARENA!**. 12월 18일 도전 콘텐츠가 추가로 열린 행사로, 임무·콘텐츠 분류에 등록했습니다.

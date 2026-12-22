@@ -62,3 +62,12 @@ for (const query of ['방흥! 경기 대회!','方興！アリーナ！','方兴
     r.official && Object.values(r.verified).every(v=>v==='official')).length,1,query);
 }
 console.log('PASS: RISE! MEGA ARENA! in all four locales under content');
+
+for (const [id,names] of [["official-content-sort-the-prezzies",["정리자! 선물을 관리할 시간이야!","仕分けの達人","分拣吧！管礼员","Endmin! Let's Sort the Prezzies!"]],["official-content-lucky-carrot-games",["'행운의 당근'의 별난 놀이","『ラッキーキャロット』のわくわくゲーム","“幸运萝卜”的妙趣游乐","Lucky Carrot's Games of Wonder"]]]) {
+  run("mainCategory='other'"); elCategory.value='group:world';
+  for (const query of names) {
+    el.query.value=query;
+    assert.equal(run('matching()').filter(r=>r.id===id && r.category==='content' && r.official && Object.values(r.verified).every(v=>v==='official')).length,1,query);
+  }
+}
+console.log('PASS: both Dec. 23 event terms in all four locales under content');

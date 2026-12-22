@@ -63,7 +63,13 @@ const additions = [
     '전쟁의 메아리 2026년 12월 16일 개방 시즌. 개별 스테이지 명칭은 이 공지에서 확인되지 않음.'],
   ['official-content-rise-mega-arena', 'content', null,
     {ko:'방흥! 경기 대회!', ja:'方興！アリーナ！', zh:'方兴！竞技大会！', en:'RISE! MEGA ARENA!'},
-    '한정 도전 이벤트. 2026년 12월 16일 개방, 12월 18일 도전 콘텐츠 갱신. 개별 스테이지 명칭은 이 공지에서 확인되지 않음.']
+    '한정 도전 이벤트. 2026년 12월 16일 개방, 12월 18일 도전 콘텐츠 갱신. 개별 스테이지 명칭은 이 공지에서 확인되지 않음.'],
+  ["official-content-sort-the-prezzies", 'content', null,
+    {"ko":"정리자! 선물을 관리할 시간이야!","ja":"仕分けの達人","zh":"分拣吧！管礼员","en":"Endmin! Let's Sort the Prezzies!"},
+    "12월 22일 공식 안내로 확인한 웹 이벤트. 2026년 12월 23일 12:00(서버 시간) 개방 예정. 개별 스테이지 명칭은 미확인."],
+  ["official-content-lucky-carrot-games", 'content', null,
+    {"ko":"'행운의 당근'의 별난 놀이","ja":"『ラッキーキャロット』のわくわくゲーム","zh":"“幸运萝卜”的妙趣游乐","en":"Lucky Carrot's Games of Wonder"},
+    "2026년 12월 16일 개방, 12월 23일 04:00(서버 시간) 콘텐츠 갱신 예정. 이벤트 명칭만 공식 확인."]
 ];
 const nameKey = value => String(value ?? '').normalize('NFKC').toLowerCase().replace(/[\p{P}\s]/gu, '');
 for (const [id, category, subcategory, names, notes, aliases = {}] of additions) {
@@ -77,7 +83,7 @@ for (const [id, category, subcategory, names, notes, aliases = {}] of additions)
     aliases: Object.fromEntries(langs.map(lang => [lang, aliases[lang] ?? []])),
     sources: sourceIds, official: true,
     verified: Object.fromEntries(langs.map(lang => [lang, 'official'])),
-    glossary: true, notes, gameVersion: '1.7', updated: id === 'official-content-rise-mega-arena' ? '2026-12-19' : '2026-12-16',
+    glossary: true, notes, gameVersion: '1.7', updated: ['official-content-sort-the-prezzies','official-content-lucky-carrot-games'].includes(id) ? '2026-12-22' : id === 'official-content-rise-mega-arena' ? '2026-12-19' : '2026-12-16',
     reviewStatus: 'official-announcement'
   });
 }
@@ -88,7 +94,7 @@ const missingImages = rows.filter(row => !row.thumbnail?.urls?.length);
 write(paths.rows, rows);
 write(paths.sources, sources);
 write(paths.categories, [...counts.keys()].sort().map(id => ({id, count: counts.get(id)})));
-write(paths.version, {...version, version: '2026.12.19.24', updated: '2026-12-19', count: rows.length, thumbnailCandidates: rows.length - missingImages.length});
+write(paths.version, {...version, version: '2026.12.22.25', updated: '2026-12-22', count: rows.length, thumbnailCandidates: rows.length - missingImages.length});
 const imageReport = new URL('./unresolved-images.tsv', import.meta.url);
 fs.writeFileSync(imageReport, 'id\tcategory\tko\ten\n' + missingImages.map(row => [row.id,row.category,row.names.ko,row.names.en].join('\t')).join('\n') + '\n');
 const unverified = new URL('./latest-review-unverified.tsv', import.meta.url);

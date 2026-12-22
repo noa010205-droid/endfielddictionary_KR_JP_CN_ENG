@@ -122918,5 +122918,75 @@
     "gameVersion": "1.7",
     "updated": "2026-12-19",
     "reviewStatus": "official-announcement"
+  },
+  {
+    "id": "official-content-sort-the-prezzies",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "정리자! 선물을 관리할 시간이야!",
+      "ja": "仕分けの達人",
+      "zh": "分拣吧！管礼员",
+      "en": "Endmin! Let's Sort the Prezzies!"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "official-world-of-shrooms-ko",
+      "official-world-of-shrooms-ja",
+      "official-world-of-shrooms-zh",
+      "official-world-of-shrooms-en"
+    ],
+    "official": true,
+    "verified": {
+      "ko": "official",
+      "ja": "official",
+      "zh": "official",
+      "en": "official"
+    },
+    "glossary": true,
+    "notes": "12월 22일 공식 안내로 확인한 웹 이벤트. 2026년 12월 23일 12:00(서버 시간) 개방 예정. 개별 스테이지 명칭은 미확인.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-22",
+    "reviewStatus": "official-announcement"
+  },
+  {
+    "id": "official-content-lucky-carrot-games",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "'행운의 당근'의 별난 놀이",
+      "ja": "『ラッキーキャロット』のわくわくゲーム",
+      "zh": "“幸运萝卜”的妙趣游乐",
+      "en": "Lucky Carrot's Games of Wonder"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "official-world-of-shrooms-ko",
+      "official-world-of-shrooms-ja",
+      "official-world-of-shrooms-zh",
+      "official-world-of-shrooms-en"
+    ],
+    "official": true,
+    "verified": {
+      "ko": "official",
+      "ja": "official",
+      "zh": "official",
+      "en": "official"
+    },
+    "glossary": true,
+    "notes": "2026년 12월 16일 개방, 12월 23일 04:00(서버 시간) 콘텐츠 갱신 예정. 이벤트 명칭만 공식 확인.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-22",
+    "reviewStatus": "official-announcement"
   }
 ]
