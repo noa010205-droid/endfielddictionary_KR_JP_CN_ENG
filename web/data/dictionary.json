@@ -122988,5 +122988,40 @@
     "gameVersion": "1.7",
     "updated": "2026-12-22",
     "reviewStatus": "official-announcement"
+  },
+  {
+    "id": "official-content-esoteric-mycology",
+    "category": "content",
+    "subcategory": null,
+    "names": {
+      "ko": "버섯의 비밀",
+      "ja": "キノコ秘話",
+      "zh": "菌类秘事",
+      "en": "Esoteric Mycology"
+    },
+    "aliases": {
+      "ko": [],
+      "ja": [],
+      "zh": [],
+      "en": []
+    },
+    "sources": [
+      "official-world-of-shrooms-ko",
+      "official-world-of-shrooms-ja",
+      "official-world-of-shrooms-zh",
+      "official-world-of-shrooms-en"
+    ],
+    "official": true,
+    "verified": {
+      "ko": "official",
+      "ja": "official",
+      "zh": "official",
+      "en": "official"
+    },
+    "glossary": true,
+    "notes": "숨겨진 구역의 여행자 특별편의 공간 그룹. 2026년 12월 27일 12:00(서버 시간) 프로토콜 공간 3개가 개방. 네 언어 공간 그룹 공식 명칭 확인. 개별 스테이지 명칭 및 게임 내부 ID, 이미지는 미확인.",
+    "gameVersion": "1.7",
+    "updated": "2026-12-28",
+    "reviewStatus": "official-announcement"
   }
 ]

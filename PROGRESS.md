@@ -1,5 +1,11 @@
 # Endfield Dictionary — 진행 기록
 
+## Build 26 (2026-12-28)
+
+- 추가 (한·일·중 간체·영): **버섯의 비밀** / **キノコ秘話** / **菌类秘事** / **Esoteric Mycology**. 12월 27일 12:00(서버 시간) 개방된 「숨겨진 구역의 여행자 특별편」 공간 그룹을 임무·콘텐츠 분류에 등록했습니다.
+- 기존 2,036개 항목 및 기존 「숨겨진 구역의 여행자」 ID를 유지하여 총 2,037개. 개별 프로토콜 공간의 명칭은 4개 언어 원문이 확인되지 않아 추가하지 않았습니다. 게임 내부 ID 및 이미지도 추정하지 않았습니다.
+- 공식 버전 안내: [한국어](https://endfield.gryphline.com/ko-kr/news/0740) · [일본어](https://endfield.gryphline.com/ja-jp/news/0740) · [중국어 간체](https://endfield.hypergryph.com/news/5979) · [영어](https://endfield.gryphline.com/en-us/news/0740).
+
 ## Build 25 (2026-12-22)
 
 - 추가 (한·일·중 간체·영): **정리자! 선물을 관리할 시간이야!** / **仕分けの達人** / **分拣吧！管礼员** / **Endmin! Let's Sort the Prezzies!** (12월 23일 개방 예정).

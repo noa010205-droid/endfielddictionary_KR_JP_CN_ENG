@@ -71,3 +71,11 @@ for (const [id,names] of [["official-content-sort-the-prezzies",["정리자! 선
   }
 }
 console.log('PASS: both Dec. 23 event terms in all four locales under content');
+
+run("mainCategory='other'"); elCategory.value='group:world';
+for (const query of ['버섯의 비밀','キノコ秘話','菌类秘事','Esoteric Mycology']) {
+  el.query.value=query;
+  assert.equal(run('matching()').filter(r=>r.id==='official-content-esoteric-mycology' && r.category==='content' && r.official && Object.values(r.verified).every(v=>v==='official')).length,1,query);
+}
+assert(rows.some(r=>r.id==='legacy-content-delver-of-the-cryptic-142'));
+console.log('PASS: Dec. 27 Esoteric Mycology in all four locales; base mode ID preserved');

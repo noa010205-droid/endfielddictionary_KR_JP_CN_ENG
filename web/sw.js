@@ -1,4 +1,4 @@
-const VERSION = 'endfield-dictionary-2026.12.22.25';
+const VERSION = 'endfield-dictionary-2026.12.28.26';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './css/style.css', './css/overrides.css',
   './js/app.js', './js/i18n.js', './js/settings.js',
