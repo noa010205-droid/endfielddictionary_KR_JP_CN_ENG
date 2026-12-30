@@ -17383,25 +17383,29 @@
     },
     "sources": [
       "legacy-glossary",
-      "review-exact-client-text"
+      "review-exact-client-text",
+      "official-world-of-shrooms-ko",
+      "official-world-of-shrooms-ja",
+      "official-world-of-shrooms-zh",
+      "official-world-of-shrooms-en"
     ],
-    "official": false,
+    "official": true,
     "verified": {
-      "ko": "client",
-      "ja": "client",
-      "zh": "client",
-      "en": "client"
+      "ko": "official",
+      "ja": "official",
+      "zh": "official",
+      "en": "official"
     },
     "glossary": true,
-    "notes": "2026-06-22 원본 문자열 ID에서 네 언어 명칭 일치 확인.",
+    "notes": "버전 1.7 공식 안내의 네 언어 명칭을 확인했습니다. 두 번째 이벤트 기간: 2026-12-31 04:00 ~ 2027-01-07 04:00 (서버 시간). 2026-06-22 원본 문자열 ID에서 네 언어 명칭 일치 확인.",
     "gameVersion": "1.7",
-    "updated": "2026-12-07",
+    "updated": "2026-12-30",
     "reviewLocalizationTextIds": [
       "2811393344941660333",
       "3627931861876051470",
       "8587360071434392738"
     ],
-    "reviewStatus": "client-2026-06-22",
+    "reviewStatus": "official-announcement",
     "pronunciations": {
       "ko": "iseong bogeub",
       "ja": "risei hokyuu",

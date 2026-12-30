@@ -74,6 +74,12 @@ const additions = [
     {ko:'버섯의 비밀', ja:'キノコ秘話', zh:'菌类秘事', en:'Esoteric Mycology'},
     '숨겨진 구역의 여행자 특별편의 공간 그룹. 2026년 12월 27일 12:00(서버 시간) 프로토콜 공간 3개가 개방. 네 언어 공간 그룹 공식 명칭 확인. 개별 스테이지 명칭 및 게임 내부 ID, 이미지는 미확인.']
 ];
+const sanity = rows.find(row => row.id === 'legacy-content-sanity-supply-144');
+if (sanity?.category !== 'content') throw new Error('Stable Sanity Supply content entry not found');
+const sanityNames = {ko:'이성 보급', ja:'理性補給', zh:'理智补给', en:'Sanity Supply'};
+verify(sanity, sanityNames, '버전 1.7 공식 안내의 네 언어 명칭을 확인했습니다. 두 번째 이벤트 기간: 2026-12-31 04:00 ~ 2027-01-07 04:00 (서버 시간). 2026-06-22 원본 문자열 ID에서 네 언어 명칭 일치 확인.');
+sanity.updated = '2026-12-30';
+
 const nameKey = value => String(value ?? '').normalize('NFKC').toLowerCase().replace(/[\p{P}\s]/gu, '');
 for (const [id, category, subcategory, names, notes, aliases = {}] of additions) {
   const existing = rows.find(row => row.id === id);
@@ -97,7 +103,7 @@ const missingImages = rows.filter(row => !row.thumbnail?.urls?.length);
 write(paths.rows, rows);
 write(paths.sources, sources);
 write(paths.categories, [...counts.keys()].sort().map(id => ({id, count: counts.get(id)})));
-write(paths.version, {...version, version: '2026.12.28.26', updated: '2026-12-28', count: rows.length, thumbnailCandidates: rows.length - missingImages.length});
+write(paths.version, {...version, version: '2026.12.30.27', updated: '2026-12-30', count: rows.length, thumbnailCandidates: rows.length - missingImages.length});
 const imageReport = new URL('./unresolved-images.tsv', import.meta.url);
 fs.writeFileSync(imageReport, 'id\tcategory\tko\ten\n' + missingImages.map(row => [row.id,row.category,row.names.ko,row.names.en].join('\t')).join('\n') + '\n');
 const unverified = new URL('./latest-review-unverified.tsv', import.meta.url);

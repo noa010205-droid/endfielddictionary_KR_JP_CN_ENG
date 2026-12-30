@@ -79,3 +79,18 @@ for (const query of ['버섯의 비밀','キノコ秘話','菌类秘事','Esoter
 }
 assert(rows.some(r=>r.id==='legacy-content-delver-of-the-cryptic-142'));
 console.log('PASS: Dec. 27 Esoteric Mycology in all four locales; base mode ID preserved');
+
+run("mainCategory='other'"); elCategory.value='group:world';
+const sanityId = 'legacy-content-sanity-supply-144';
+const sanityRows = rows.filter(r=>r.id===sanityId);
+assert.equal(sanityRows.length,1);
+assert.equal(sanityRows[0].category,'content');
+assert(sanityRows[0].official && Object.values(sanityRows[0].verified).every(v=>v==='official'));
+assert.equal(sanityRows[0].reviewLocalizationTextIds.length,3);
+for (const lang of ['ko','ja','zh','en']) assert(sanityRows[0].sources.includes('official-world-of-shrooms-'+lang),lang);
+for (const query of ['이성 보급','理性補給','理智补给','Sanity Supply']) {
+  el.query.value=query;
+  assert.equal(run('matching()').filter(r=>r.id===sanityId).length,1,query);
+  assert.equal(rows.filter(r=>Object.values(r.names).includes(query)).length,1,query);
+}
+console.log('PASS: Sanity Supply verified in all four locales; stable ID, source links and client text IDs retained');

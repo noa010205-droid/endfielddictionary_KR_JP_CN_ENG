@@ -208,3 +208,6 @@ Added romanization display, settings switch, accent-insensitive search and detai
 
 ## Build 21
 2026-12-07: Expanded equipment to 291 and covered 121 unique industrial product names; 2,028 total entries. See BUILD21_REVIEW.md. Full offline-preview regeneration and code checks pass; live browser policy prevents rendering validation.
+
+## Build 27 (2026-12-30)
+- Verified the existing Sanity Supply content entry against the four official localized version 1.7 announcements; preserved stable ID, previous aliases, client text IDs, and count. Second window: 2026-12-31 04:00 to 2027-01-07 04:00 server time. Updated cache version and added grouped-search regression coverage.
